@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  --color-brand-50: #fcf5f3;
+  --color-brand-100: #f7e7e4;
+  --color-brand-200: #eecec9;
+  --color-brand-300: #e1a69d;
+  --color-brand-400: #d07c70;
+  --color-brand-500: #c25f52;
+  --color-brand-600: #b84f43;
+  --color-brand-700: #a94338;
+  --color-brand-800: #8b2f23;
+  --color-brand-900: #6f241c;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #1f2937;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

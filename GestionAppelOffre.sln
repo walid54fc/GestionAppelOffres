@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestionAppelOffre", "GestionAppelOffre.csproj", "{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A9EA266-4140-45EE-AC8D-C29D83A30B0B}
+	EndGlobalSection
+EndGlobal

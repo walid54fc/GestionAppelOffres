@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|c:\\users\\walid\\source\\repos\\gestionappeloffre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|c:\\users\\walid\\source\\repos\\gestionappeloffre\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|c:\\users\\walid\\source\\repos\\gestionappeloffre\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|solutionrelative:models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|c:\\users\\walid\\source\\repos\\gestionappeloffre\\models\\offre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|solutionrelative:models\\offre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|c:\\users\\walid\\source\\repos\\gestionappeloffre\\models\\appeloffre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|solutionrelative:models\\appeloffre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|c:\\users\\walid\\source\\repos\\gestionappeloffre\\controllers\\acteengagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C513AE1-1FD7-4E88-85ED-CABDD79E89DB}|GestionAppelOffre.csproj|solutionrelative:controllers\\acteengagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-13T09:57:23.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAwH4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T13:35:40.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Offre.cs",
+              "DocumentMoniker": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Models\\Offre.cs",
+              "RelativeDocumentMoniker": "Models\\Offre.cs",
+              "ToolTip": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Models\\Offre.cs",
+              "RelativeToolTip": "Models\\Offre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:45:41.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppelOffre.cs",
+              "DocumentMoniker": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Models\\AppelOffre.cs",
+              "RelativeDocumentMoniker": "Models\\AppelOffre.cs",
+              "ToolTip": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Models\\AppelOffre.cs",
+              "RelativeToolTip": "Models\\AppelOffre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T15:45:20.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActeEngagementController.cs",
+              "DocumentMoniker": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Controllers\\ActeEngagementController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ActeEngagementController.cs",
+              "ToolTip": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Controllers\\ActeEngagementController.cs",
+              "RelativeToolTip": "Controllers\\ActeEngagementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T09:54:00.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\walid\\source\\repos\\GestionAppelOffre\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADgvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T09:03:02.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
