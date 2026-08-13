@@ -387,8 +387,8 @@ Avant de lancer le projet, assurez-vous de disposer des éléments nécessaires 
 Après avoir configuré la base de données et les paramètres de l'application :
 
 ```bash
-git clone <URL_DU_REPOSITORY>
-cd <NOM_DU_PROJET>
+git clone [<URL_DU_REPOSITORY>](https://github.com/walid54fc/GestionAppelOffres)
+cd GestionAppelOffres
 ```
 
 Puis lancer le backend et le frontend selon l'organisation du projet.
