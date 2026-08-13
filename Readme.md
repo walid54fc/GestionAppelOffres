@@ -387,7 +387,7 @@ Avant de lancer le projet, assurez-vous de disposer des éléments nécessaires 
 Après avoir configuré la base de données et les paramètres de l'application :
 
 ```bash
-git clone git https://github.com/walid54fc/GestionAppelOffres
+git clone https://github.com/walid54fc/GestionAppelOffres
 cd GestionAppelOffres
 ```
 
