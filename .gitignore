@@ -1,0 +1,92 @@
+# Build results
+
+bin/
+obj/
+out/
+
+# Visual Studio
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+
+.vscode/
+
+# Rider / JetBrains
+
+.idea/
+*.sln.iml
+
+# NuGet
+
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Logs
+
+*.log
+logs/
+
+# Test results
+
+TestResults/
+*.trx
+
+# Code coverage
+
+coverage/
+*.coverage
+*.coveragexml
+
+# ASP.NET Core
+
+appsettings.Development.json
+appsettings.Local.json
+
+# Environment / secrets
+
+.env
+.env.*
+!.env.example
+
+# User secrets
+
+secrets.json
+
+# Database files
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Entity Framework
+
+Migrations/
+
+# Publish / deployment
+
+publish/
+PublishProfiles/
+*.publishsettings
+
+# Docker
+
+docker-compose.override.yml
+
+# OS generated files
+
+.DS_Store
+Thumbs.db
+
+# Temporary files
+
+*.tmp
+*.temp
+*.swp
+*~
